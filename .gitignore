@@ -1,0 +1,16 @@
+# Build & Binary Outputs
+build/
+*.o
+*.elf
+*.bin
+*.pkg
+
+# Temporary Helper Scripts & Archives
+*.py
+*.tar.gz
+*.zip
+
+# IDE & OS Files
+.vscode/
+.DS_Store
+Thumbs.db
